@@ -29,6 +29,7 @@ Minha regra: **o modelo lê, o código decide.** A IA lê e escreve; número, do
 | Projeto | O que faz | Status |
 |---------|-----------|--------|
 | [Validador de CNPJ com letras, CPF e NF-e](https://tibelleck.github.io/portfolio/validador/) | Ferramenta grátis e pública: confere CNPJ (inclusive alfanumérico), CPF e chave de NF-e, um por um ou em lote, direto no navegador | 🟢 no ar |
+| [Painel de pós-venda de oficina](https://tibelleck.github.io/portfolio/painel-oficina/) | Análise de 4.256 ordens de serviço (fictícias): faturamento, ONTIME, OTIF e satisfação, com comparação ano a ano e medidas DAX | 🟢 no ar |
 | [Extrator de Documentos Fiscais](https://github.com/TiBelleck/ai-document-extractor) | OCR + IA para nota fiscal, boleto e orçamento, com validação de CNPJ, CPF, chave da NF-e e totais. 27 testes | ✅ público, testado contra API real |
 | Motor de Atendimento WhatsApp + IA | Vários clientes na Cloud API oficial da Meta, com proteção contra prompt injection. 84 testes | 🔒 privado, sob demanda |
 | Check-in de Guinchos (Kavak) | App de celular para a portaria registrar a entrada e a saída de veículos de guincho, com autorização em 3 perfis, fotos no Drive e auditoria no Sheets | ✅ piloto entregue |
