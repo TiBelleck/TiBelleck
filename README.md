@@ -11,7 +11,10 @@
 ### 🚀 Sobre mim
 Construo automações com IA que tiram pessoas de tarefa repetitiva: atendimento por WhatsApp, leitura de nota fiscal e integração entre sistemas.
 
-Comecei com uma loja de informática (hardware, redes e suporte direto ao cliente). Fiz 1 ano de faculdade de Tecnologia da Informação e segui estudando por conta própria. Hoje sou **consultor técnico de pós-venda na Kavak** e uso esse dia a dia de atendimento para enxergar o que vale automatizar.
+Comecei com uma loja de informática (hardware, redes e suporte direto ao cliente). Fiz 1 ano de faculdade de Tecnologia da Informação e segui estudando por conta própria. Desde abril de 2026 sou **consultor técnico de pós-venda na Kavak**. Lá, além do atendimento, criei ferramentas para a operação:
+- painel de atendimento aos clientes
+- app de pesquisa de satisfação
+- app de check-in e check-out da portaria, para registrar os carros que entram e saem
 
 Minha regra: **o modelo lê, o código decide.** A IA lê e escreve; número, documento e regra de negócio são conferidos por código testado.
 
