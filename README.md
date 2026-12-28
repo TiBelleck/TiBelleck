@@ -32,7 +32,7 @@ Minha regra: **o modelo lê, o código decide.** A IA lê e escreve; número, do
 | [Painel de pós-venda de oficina](https://tibelleck.github.io/portfolio/painel-oficina/) | Análise de 4.256 ordens de serviço (fictícias): faturamento, ONTIME, OTIF e satisfação, com comparação ano a ano e medidas DAX | 🟢 no ar |
 | [Extrator de Documentos Fiscais](https://github.com/TiBelleck/ai-document-extractor) | OCR + IA para nota fiscal, boleto e orçamento, com validação de CNPJ, CPF, chave da NF-e e totais. 27 testes | ✅ público, testado contra API real |
 | Motor de Atendimento WhatsApp + IA | Vários clientes na Cloud API oficial da Meta, com proteção contra prompt injection. 84 testes | 🔒 privado, sob demanda |
-| Check-in de Guinchos (Kavak) | App de celular para a portaria registrar a entrada e a saída de veículos de guincho, com autorização em 3 perfis, fotos no Drive e auditoria no Sheets | ✅ piloto entregue |
+| Check-in de Guinchos | App de celular para a portaria registrar a entrada e a saída de veículos de guincho, com autorização em 3 perfis, fotos no Drive e auditoria no Sheets | ✅ piloto entregue |
 | Triagem de Diagnóstico Automotivo | Recebe o relato de um defeito e devolve sistemas envolvidos, causas candidatas e verificações seguras, usando o manual como evidência (RAG). 223 testes | 🔨 em desenvolvimento |
 | Acompanhamento de Sinistro | WhatsApp avisa o segurado sobre o reparo do veículo antes de ele perguntar. Em teste com 64 conversas simuladas, 58% foram resolvidas sem atendente | 📘 estudo de caso |
 | NEXUS | Agente de voz com LLM e ferramentas (busca na web, leitura de arquivos, memória), com permissão mínima por ferramenta | 🔒 privado, sob demanda |
