@@ -1,54 +1,58 @@
-### Olá 👋 Eu sou o **Tiago**
+<a href="https://tibelleck.github.io/portfolio/"><img src="topo.webp" alt="Tiago Rodrigues Belleck. Automação e inteligência artificial para empresas" width="100%"></a>
 
-**Automação com IA** | Agentes inteligentes, chatbots no WhatsApp e extração de documentos
+Desenvolvo automações e ferramentas com inteligência artificial para pequenas e médias empresas: dashboards, planilhas automáticas, leitura de notas fiscais, atendimento por WhatsApp e integração de sistemas.
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tibelleck)
-[![Portfólio](https://img.shields.io/badge/-Portf%C3%B3lio-34d399?style=flat&logo=googlechrome&logoColor=white)](https://tibelleck.github.io/portfolio/)
-[![Email](https://img.shields.io/badge/-Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:tirodrigues@gmail.com)
+A IA faz a leitura e a redação. Cálculos, documentos e regras do negócio são validados por código testado.
 
----
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-0b6848?style=for-the-badge)](https://tibelleck.github.io/portfolio/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/tibelleck) [![E-mail](https://img.shields.io/badge/E--mail-374151?style=for-the-badge)](mailto:tirodrigues@gmail.com)
 
-### 🚀 Sobre mim
-Construo automações com IA que tiram pessoas de tarefa repetitiva: atendimento por WhatsApp, leitura de nota fiscal e integração entre sistemas.
+## Projetos em destaque
 
-Comecei com uma loja de informática (hardware, redes e suporte direto ao cliente). Depois trabalhei com vistoria veicular, análise de seguros de automóveis (2017–2021) e venda de seminovos (2021–2022). Cursei 1 ano de Inteligência Artificial na UNIFAEL e segui estudando por conta própria. Desde abril de 2026 sou **consultor técnico de pós-venda na Kavak**. Lá, além do atendimento, criei ferramentas para a operação:
-- painel de atendimento aos clientes
-- app de pesquisa de satisfação
-- app de check-in e check-out da portaria, para registrar os carros que entram e saem
+| [Dashboard de pós-venda automotivo](https://tibelleck.github.io/portfolio/painel-oficina/) | [Validador de CNPJ, CPF e NF-e](https://tibelleck.github.io/portfolio/validador/) |
+| :--- | :--- |
+| <a href="https://tibelleck.github.io/portfolio/painel-oficina/"><img src="imagens/painel.webp" alt="Indicadores de faturamento, prazo e nota do cliente" width="420"></a> | <a href="https://tibelleck.github.io/portfolio/validador/"><img src="imagens/validador.webp" alt="Lista de documentos conferidos, com um erro apontado" width="420"></a> |
+| Dashboard de faturamento, prazos e satisfação em 4.256 ordens de serviço fictícias, com filtros. **Disponível online.** | Confere um número ou uma coluna inteira do Excel e aponta o erro. **Gratuito e online.** |
+| **[Extrator de documentos fiscais](https://github.com/TiBelleck/ai-document-extractor)** | **Check-in de guinchos** |
+| <a href="https://github.com/TiBelleck/ai-document-extractor"><img src="imagens/extrator.webp" alt="Nota fiscal fictícia transformada em planilha conferida" width="420"></a> | <img src="imagens/checkin.webp" alt="Telas ilustrativas de registro e aprovação" width="420"> |
+| Lê foto ou PDF de nota, boleto e orçamento, e valida os dados antes de gravar. **Código aberto.** | Aplicativo de celular para registrar a entrada e a saída de veículos, com fotos e aprovação. **Piloto entregue.** |
 
-Minha regra: **o modelo lê, o código decide.** A IA lê e escreve; número, documento e regra de negócio são conferidos por código testado.
+<sub>Imagens ilustrativas, com dados fictícios.</sub>
 
-### 🔧 Tecnologias
-- **Linguagens:** Python, JavaScript, TypeScript, SQL, PowerShell, HTML/CSS
-- **IA:** OpenAI, Anthropic, Mistral, Whisper, ElevenLabs, MCP
-- **Ferramentas:** n8n, FastAPI, Node.js, Docker, SQLite, SQLAlchemy, Git
-- **Dados:** Power BI, Microsoft Fabric, PostgreSQL
-- **Google Workspace:** Apps Script, Sheets, Drive
+## Outros projetos
 
-### 📂 Projetos em destaque
-| Projeto | O que faz | Status |
-|---------|-----------|--------|
-| [Validador de CNPJ com letras, CPF e NF-e](https://tibelleck.github.io/portfolio/validador/) | Ferramenta grátis e pública: confere CNPJ (inclusive alfanumérico), CPF e chave de NF-e, um por um ou em lote, direto no navegador | 🟢 no ar |
-| [Painel de pós-venda de oficina](https://tibelleck.github.io/portfolio/painel-oficina/) | Análise de 4.256 ordens de serviço (fictícias): faturamento, ONTIME, OTIF e satisfação, com comparação ano a ano e medidas DAX | 🟢 no ar |
-| [Extrator de Documentos Fiscais](https://github.com/TiBelleck/ai-document-extractor) | OCR + IA para nota fiscal, boleto e orçamento, com validação de CNPJ, CPF, chave da NF-e e totais. 27 testes | ✅ público, testado contra API real |
-| Motor de Atendimento WhatsApp + IA | Vários clientes na Cloud API oficial da Meta, com proteção contra prompt injection. 84 testes | 🔒 privado, sob demanda |
-| Check-in de Guinchos | App de celular para a portaria registrar a entrada e a saída de veículos de guincho, com autorização em 3 perfis, fotos no Drive e auditoria no Sheets | ✅ piloto entregue |
-| Triagem de Diagnóstico Automotivo | Recebe o relato de um defeito e devolve sistemas envolvidos, causas candidatas e verificações seguras, usando o manual como evidência (RAG). 223 testes | 🔨 em desenvolvimento |
-| Acompanhamento de Sinistro | WhatsApp avisa o segurado sobre o reparo do veículo antes de ele perguntar. Em teste com 64 conversas simuladas, 58% foram resolvidas sem atendente | 📘 estudo de caso |
-| NEXUS | Agente de voz com LLM e ferramentas (busca na web, leitura de arquivos, memória), com permissão mínima por ferramenta | 🔒 privado, sob demanda |
-| JARVIS | Agente pessoal com MCP, memória e automação | 🔨 em construção |
+| Projeto | O que faz |
+| :--- | :--- |
+| **Dashboards e painéis** | |
+| Painel de atendimento | Acompanha os atendimentos aos clientes no pós-venda |
+| Painel de TV para recepção | Mostra a fila e a situação de cada atendimento |
+| Pesquisa de satisfação | Aplicativo que coleta a avaliação dos clientes |
+| **Automação e IA** | |
+| Atendimento por WhatsApp | Responde clientes pelo canal oficial da Meta, com os dados de cada empresa isolados |
+| Acompanhamento de sinistro | Informa segurado, corretor e seguradora sobre o reparo do veículo. Em desenvolvimento |
+| Diagnóstico automotivo | Indica causas possíveis e checagens seguras, com base em manuais. Em desenvolvimento |
+| Prospecção de empresas | Fluxo no n8n que consulta CNPJs, dá nota a cada empresa e prepara um rascunho para aprovação |
+| NEXUS e JARVIS | Assistentes pessoais com voz, memória e ferramentas |
+| **Sites e aplicativos** | |
+| Site de recreação infantil | Página de apresentação com contato por WhatsApp |
+| Meus Estudos | Aplicativo Android com plano de estudos, cronômetro e lembretes |
 
-👉 [Ver o portfólio completo](https://tibelleck.github.io/portfolio/)
+## Experiência
 
-### 🎓 Formação, certificações e cursos
-- UNIFAEL: Inteligência Artificial (EAD, 1 ano cursado)
-- Microsoft Learn (selos): Comece a criar com o Power BI · Introdução à análise de ponta a ponta com o Microsoft Fabric · Criar relatórios interativos com o Copilot para Power BI
-- DIO: Bootcamp Bradesco GenAI & Dados · A Era da IA: Machine Learning, LLMs, IA Generativa e Agentes
-- SENAI: Funileiro Automotivo · Data Byte: Hardware e Redes · Cursos Pro: Manutenção de Impressoras · Microcamp: Pacote Office
+- **Kavak**, desde abril de 2026: consultor técnico de pós-venda. Criei ferramentas para a operação: painel de atendimento, pesquisa de satisfação e aplicativo de controle de portaria.
+- **Setor automotivo e seguros**: vistoria de veículos, apoio a avaliações e venda de seminovos em concessionária Mitsubishi.
+- **Tecnologia**: loja própria de informática, com manutenção de computadores, notebooks e impressoras.
 
-### 📊 GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=TiBelleck&show_icons=true&theme=dracula)
+## Tecnologias
 
----
+| Área | Ferramentas |
+| :--- | :--- |
+| Automação e IA | n8n, MCP, WhatsApp Cloud API, OpenAI, Anthropic, Mistral |
+| Linguagens | Python, JavaScript, TypeScript, SQL |
+| Dados | Power BI, Microsoft Fabric, PostgreSQL, SQLite |
+| Desenvolvimento | FastAPI, Node.js, Docker, Git, Apps Script |
 
-*"O futuro pertence àqueles que automatizam o presente."*
+## Formação
+
+- **UNIFAEL**: Inteligência Artificial (1 ano cursado)
+- **Microsoft Learn**: Power BI, Microsoft Fabric e Copilot para Power BI
+- **DIO**: Bradesco GenAI & Dados · Machine Learning, LLMs, IA Generativa e Agentes
