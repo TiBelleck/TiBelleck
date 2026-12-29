@@ -10,10 +10,10 @@ A IA faz a leitura e a redação. Cálculos, documentos e regras do negócio sã
 
 | [Dashboard de pós-venda automotivo](https://tibelleck.github.io/portfolio/painel-oficina/) | [Validador de CNPJ, CPF e NF-e](https://tibelleck.github.io/portfolio/validador/) |
 | :--- | :--- |
-| <a href="https://tibelleck.github.io/portfolio/painel-oficina/"><img src="imagens/painel.webp" alt="Indicadores de faturamento, prazo e nota do cliente" width="420"></a> | <a href="https://tibelleck.github.io/portfolio/validador/"><img src="imagens/validador.webp" alt="Lista de documentos conferidos, com um erro apontado" width="420"></a> |
+| <a href="https://tibelleck.github.io/portfolio/painel-oficina/"><img src="imagens/painel-3d.webp" alt="Indicadores de faturamento, prazo e nota do cliente" width="420"></a> | <a href="https://tibelleck.github.io/portfolio/validador/"><img src="imagens/validador-3d.webp" alt="Lista de documentos conferidos, com um erro apontado" width="420"></a> |
 | Dashboard de faturamento, prazos e satisfação em 4.256 ordens de serviço fictícias, com filtros. **Disponível online.** | Confere um número ou uma coluna inteira do Excel e aponta o erro. **Gratuito e online.** |
 | **[Extrator de documentos fiscais](https://github.com/TiBelleck/ai-document-extractor)** | **Check-in de guinchos** |
-| <a href="https://github.com/TiBelleck/ai-document-extractor"><img src="imagens/extrator.webp" alt="Nota fiscal fictícia transformada em planilha conferida" width="420"></a> | <img src="imagens/checkin.webp" alt="Telas ilustrativas de registro e aprovação" width="420"> |
+| <a href="https://github.com/TiBelleck/ai-document-extractor"><img src="imagens/extrator-3d.webp" alt="Nota fiscal fictícia transformada em planilha conferida" width="420"></a> | <img src="imagens/checkin-3d.webp" alt="Telas ilustrativas de registro e aprovação" width="420"> |
 | Lê foto ou PDF de nota, boleto e orçamento, e valida os dados antes de gravar. **Código aberto.** | Aplicativo de celular para registrar a entrada e a saída de veículos, com fotos e aprovação. **Piloto entregue.** |
 
 <sub>Imagens ilustrativas, com dados fictícios.</sub>
