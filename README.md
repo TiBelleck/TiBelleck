@@ -1,4 +1,4 @@
-<a href="https://tibelleck.github.io/portfolio/"><img src="topo.webp" alt="Tiago Rodrigues Belleck. Automação e inteligência artificial para empresas" width="100%"></a>
+<a href="https://tibelleck.github.io/portfolio/"><img src="linha-3d.webp" alt="Automação e IA para eliminar o trabalho repetitivo. Nota fiscal, WhatsApp e planilha passam pela IA e viram dashboard" width="100%"></a>
 
 Desenvolvo automações e ferramentas com inteligência artificial para pequenas e médias empresas: dashboards, planilhas automáticas, leitura de notas fiscais, atendimento por WhatsApp e integração de sistemas.
 
